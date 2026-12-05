@@ -92,7 +92,7 @@ export async function auth(rxid, url) {
         return Outcome.pass();
       } else {
         const [d, h] = ak.split(akdelim);
-        a6 += d + akdelim + h.slice(0, 6) + " ";
+        a6 += d + akdelim + h?.slice(0, 6) + " ";
       }
     }
 
